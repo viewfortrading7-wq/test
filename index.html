@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>My Wallet</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#064e3b">
+<style>
+:root{--bg:#eef5f1;--card:#fff;--ink:#0c2a20;--mute:#5b7369;--g:#059669;--r:#dc4c4c;--line:#d7e5de}
+.dark{--bg:#071a14;--card:#0f271f;--ink:#e7f5ee;--mute:#91aea2;--line:#1f4034;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;font:16px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:520px;margin:auto;padding:16px 16px 110px}h1{font-size:1.3rem}h2{font-size:1rem;margin:24px 0 8px}
+.card{background:var(--card);border-radius:22px;padding:16px;margin:12px 0;box-shadow:0 8px 24px #05966914}
+input,select,button{font:inherit;color:inherit;width:100%;padding:12px;margin:5px 0;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+button{cursor:pointer;font-weight:600}.p{background:var(--g);color:#fff}.red{background:var(--r);color:#fff}
+.row{display:flex;gap:8px;align-items:center}.grow{flex:1;min-width:0;overflow-wrap:anywhere}small{color:var(--mute)}
+.ring{width:240px;height:240px;margin:auto;border-radius:50%;display:grid;place-items:center;transition:--p .8s;background:conic-gradient(var(--g) calc(var(--p)*1%),var(--r) 0)}
+@property --p{syntax:'<number>';inherits:false;initial-value:100}
+.ring>div{width:196px;height:196px;border-radius:50%;background:var(--card);display:grid;place-content:center;text-align:center}.ring b{font-size:1.8rem}
+.donut{width:150px;height:150px;border-radius:50%;margin:8px auto;-webkit-mask:radial-gradient(transparent 45px,#000 46px);mask:radial-gradient(transparent 45px,#000 46px)}
+.bar{height:8px;border-radius:8px;background:var(--g)}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);display:flex;padding:4px 8px env(safe-area-inset-bottom);border-top:1px solid var(--line)}nav button{border:0;font-size:.8rem}nav .on{color:var(--g)}
+dialog{border:0;border-radius:22px;width:min(94vw,440px);background:var(--card);color:var(--ink)}
+#msg{position:fixed;bottom:auto;margin:0;border:0;top:12px;left:12px;right:12px;text-align:center;background:var(--ink);color:var(--bg);padding:10px;border-radius:12px;display:none;z-index:9}
+</style></head><body><main id="app">Loading…</main><nav id="nav" hidden></nav><dialog id="dlg"></dialog><div id="msg" role="status" popover="manual"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script><script src="app.js"></script></body></html>
